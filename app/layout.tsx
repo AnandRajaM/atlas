@@ -9,7 +9,7 @@ const _geist = Geist({ subsets: ["latin"] })
 const _geistMono = Geist_Mono({ subsets: ["latin"] })
 
 export const metadata: Metadata = {
-  title: "SwiftLine Express | Global Logistics & Delivery",
+  title: "Atlas | Global Logistics",
   description:
     "Fast, reliable shipping and logistics services worldwide. Track packages, schedule deliveries, and explore our business solutions.",
   generator: "v0.app",
